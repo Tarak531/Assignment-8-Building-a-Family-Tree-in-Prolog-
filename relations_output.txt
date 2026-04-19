@@ -1,0 +1,14 @@
+Expected Output for family_relations.pl
+======================================
+
+?- grandparent(albert, charles).
+true.
+
+?- setof(S, sibling(charles, S), Siblings).
+Siblings = [emily].
+
+?- cousin(charles, frank).
+true.
+
+?- setof(C, cousin(emily, C), Cousins).
+Cousins = [frank, grace].

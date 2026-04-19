@@ -1,0 +1,11 @@
+Expected Output for family_recursive.pl
+======================================
+
+?- ancestor(albert, sophia).
+true.
+
+?- setof(D, descendant(D, albert), Descendants).
+Descendants = [brian, charles, diana, emily, frank, grace, henry, jack, sophia].
+
+?- setof(D, descendant(D, diana), Descendants).
+Descendants = [frank, grace, jack].

@@ -1,0 +1,11 @@
+Expected Output for family_facts.pl
+==================================
+
+?- setof(C, child(C, albert), Children).
+Children = [brian, diana].
+
+?- father(albert, brian).
+true.
+
+?- mother(alice, diana).
+true.
